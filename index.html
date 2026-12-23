@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%233f4fd1'/><path d='M7 3h2v10H7zM4 4h8v1.5H4z' fill='white'/></svg>" />
+    <title>SteelDesk · React POC</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- #region config-tag -->
+    <!-- Loaded BEFORE the app and not hashed, so each environment can replace it without a rebuild -->
+    <script src="/config.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- #endregion config-tag -->
+  </body>
+</html>
